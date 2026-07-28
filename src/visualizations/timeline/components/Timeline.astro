@@ -1,0 +1,67 @@
+---
+import eventsData from "../data/events.json";
+import "../styles/timeline.css";
+
+const events = [...eventsData].sort((a, b) => a.year - b.year);
+---
+
+<section class="timeline-page">
+  <header class="timeline-intro">
+    <p class="timeline-kicker">Bolivian Music Editions</p>
+
+    <h1>Una historia de la música boliviana</h1>
+
+    <p class="timeline-intro-text">
+      Instituciones, obras, agrupaciones y acontecimientos que transformaron
+      distintas maneras de escuchar y construir el país.
+    </p>
+
+    <span class="timeline-scroll">Desliza para recorrer</span>
+  </header>
+
+  <div class="timeline" aria-label="Línea de tiempo de la música boliviana">
+    <div class="timeline-line" aria-hidden="true"></div>
+
+    {
+      events.map((event, index) => (
+        <article
+          class={`timeline-event ${index % 2 === 0 ? "timeline-event--left" : "timeline-event--right"}`}
+          data-timeline-event
+        >
+          <div class="timeline-marker" aria-hidden="true"></div>
+
+          <div class="timeline-content">
+            <p class="timeline-year">{event.dateLabel}</p>
+
+            <h2>{event.title}</h2>
+
+            <p class="timeline-description">{event.description}</p>
+
+            <p class="timeline-category">{event.category}</p>
+          </div>
+        </article>
+      ))
+    }
+  </div>
+</section>
+
+<script>
+  const events = document.querySelectorAll("[data-timeline-event]");
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        entry.target.classList.toggle(
+          "timeline-event--visible",
+          entry.isIntersecting
+        );
+      });
+    },
+    {
+      threshold: 0.25,
+      rootMargin: "-10% 0px -10% 0px",
+    }
+  );
+
+  events.forEach((event) => observer.observe(event));
+</script>

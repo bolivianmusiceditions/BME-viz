@@ -1,0 +1,402 @@
+[
+  {
+    "id": "musica-la-plata",
+    "year": 1680,
+    "dateLabel": "Siglos XVII–XIX",
+    "title": "Producción musical en La Plata",
+    "description": "En la actual Sucre se producen y copian numerosas obras destinadas a la Catedral de La Plata y al Oratorio de San Felipe Neri.",
+    "category": "archivo"
+  },
+  {
+    "id": "conservatorio-nacional",
+    "year": 1907,
+    "dateLabel": "1907",
+    "title": "Fundación del Conservatorio Nacional de Música",
+    "description": "La creación del Conservatorio en La Paz establece una institución permanente para la formación profesional de músicos.",
+    "category": "institucion"
+  },
+  {
+    "id": "orquesta-nacional-conciertos",
+    "year": 1940,
+    "dateLabel": "1940",
+    "title": "Creación de la Orquesta Nacional de Conciertos",
+    "description": "José Velasco Maidana organiza una agrupación orquestal que antecede a la futura Orquesta Sinfónica Nacional.",
+    "category": "institucion"
+  },
+  {
+    "id": "fundacion-osn",
+    "year": 1945,
+    "dateLabel": "1945",
+    "title": "Fundación de la Orquesta Sinfónica Nacional",
+    "description": "Bolivia establece una orquesta oficial dedicada al repertorio sinfónico y a la actividad musical pública.",
+    "category": "institucion"
+  },
+  {
+    "id": "primer-concierto-osn",
+    "year": 1947,
+    "dateLabel": "1947",
+    "title": "Primer concierto de la Orquesta Sinfónica Nacional",
+    "description": "La orquesta realiza su presentación inaugural en el Teatro Municipal de La Paz bajo la dirección de Erich Eisner.",
+    "category": "concierto"
+  },
+  {
+    "id": "los-jairas",
+    "year": 1966,
+    "dateLabel": "1966",
+    "title": "Formación de Los Jairas",
+    "description": "El conjunto participa en la renovación urbana de la música andina mediante una formación centrada en quena, charango, guitarra, voz y percusión.",
+    "category": "agrupacion"
+  },
+  {
+    "id": "aqui-canta-bolivia",
+    "year": 1969,
+    "dateLabel": "1969",
+    "title": "Primer festival Aquí Canta Bolivia",
+    "description": "Oruro se convierte en punto de encuentro para intérpretes y compositores procedentes de distintas regiones del país.",
+    "category": "festival"
+  },
+  {
+    "id": "jaime-mendoza-nava-apolo",
+    "year": 1969,
+    "dateLabel": "1969",
+    "title": "Un carnavalito boliviano acompaña la transmisión del Apolo 11",
+    "description": "Jaime Mendoza Nava compone una pieza inspirada en el carnavalito para la cobertura televisiva estadounidense del viaje a la Luna.",
+    "category": "circulacion"
+  },
+  {
+    "id": "luzmila-carpio",
+    "year": 1971,
+    "dateLabel": "1971",
+    "title": "Luzmila Carpio es proclamada Ñusta",
+    "description": "El reconocimiento impulsa una trayectoria marcada por el canto en quechua y por la proyección internacional de repertorios indígenas bolivianos.",
+    "category": "persona"
+  },
+  {
+    "id": "wara",
+    "year": 1972,
+    "dateLabel": "1972",
+    "title": "Formación de Wara",
+    "description": "La agrupación paceña comienza a relacionar rock progresivo, instrumentos andinos y reflexión sobre la identidad cultural boliviana.",
+    "category": "agrupacion"
+  },
+  {
+    "id": "savia-andina",
+    "year": 1975,
+    "dateLabel": "1975",
+    "title": "Formación de Savia Andina",
+    "description": "El grupo desarrolla una de las trayectorias más reconocidas de la música andina boliviana dentro y fuera del país.",
+    "category": "agrupacion"
+  },
+  {
+    "id": "archivos-abnb",
+    "year": 1980,
+    "dateLabel": "1980",
+    "title": "Los manuscritos musicales de La Plata ingresan al ABNB",
+    "description": "Importantes conjuntos documentales pasan al Archivo y Biblioteca Nacionales de Bolivia para su conservación e investigación.",
+    "category": "archivo"
+  },
+  {
+    "id": "festijazz",
+    "year": 1987,
+    "dateLabel": "1987",
+    "title": "Nace el FestiJazz de La Paz",
+    "description": "El festival contribuye a consolidar un espacio de encuentro para músicos bolivianos y posteriormente para artistas internacionales.",
+    "category": "festival"
+  },
+  {
+    "id": "loukass",
+    "year": 1990,
+    "dateLabel": "1990",
+    "title": "Formación de Loukass",
+    "description": "La banda paceña se convierte en una referencia del rock boliviano de los años noventa y alcanza una audiencia masiva con repertorio propio.",
+    "category": "agrupacion"
+  },
+  {
+    "id": "misiones-chiquitos",
+    "year": 1991,
+    "dateLabel": "1991",
+    "title": "Reconocimiento internacional de las Misiones de Chiquitos",
+    "description": "La atención internacional fortalece el estudio, la recuperación y la circulación del patrimonio musical conservado en las antiguas misiones.",
+    "category": "patrimonio"
+  },
+  {
+    "id": "festival-barroco",
+    "year": 1996,
+    "dateLabel": "1996",
+    "title": "Primer Festival de Música Renacentista y Barroca Americana",
+    "description": "El encuentro devuelve a los escenarios repertorios conservados en los archivos musicales de Chiquitos y Moxos.",
+    "category": "festival"
+  },
+  {
+    "id": "wayna-tambo",
+    "year": 1995,
+    "dateLabel": "Década de 1990",
+    "title": "Wayna Tambo impulsa la producción cultural en El Alto",
+    "description": "El espacio articula comunicación comunitaria, creación juvenil y nuevas expresiones urbanas vinculadas con la identidad aymara.",
+    "category": "institucion"
+  },
+  {
+    "id": "ukamau-y-ke",
+    "year": 2003,
+    "dateLabel": "2003",
+    "title": "Formación de Ukamau y Ké",
+    "description": "El proyecto de Abraham Bojórquez y Ronald Bautista vincula rap, lengua aymara, identidad indígena y denuncia social.",
+    "category": "agrupacion"
+  },
+  {
+    "id": "para-la-raza",
+    "year": 2006,
+    "dateLabel": "2006",
+    "title": "Publicación de Para la raza",
+    "description": "El disco de Ukamau y Ké se convierte en una referencia del hip hop aymara y de las nuevas narrativas musicales de El Alto.",
+    "category": "obra"
+  },
+  {
+    "id": "documental-ukamau-y-ke",
+    "year": 2017,
+    "dateLabel": "2017",
+    "title": "Estreno del documental Ukamau y Ké",
+    "description": "La película recupera la vida de Abraham Bojórquez y amplía la circulación de la historia del hip hop aymara boliviano.",
+    "category": "documental"
+  },
+  {
+  "id": "simeon-roncal-cueca-piano",
+  "year": 1915,
+  "dateLabel": "Comienzos del siglo XX",
+  "title": "Simeón Roncal lleva la cueca al piano de concierto",
+  "description": "Sus cuecas para piano desarrollan una escritura elaborada a partir de una forma musical popular y contribuyen a consolidarla dentro del repertorio académico boliviano.",
+  "category": "obra"
+},
+{
+  "id": "eduardo-caba-aires-indios",
+  "year": 1927,
+  "dateLabel": "Década de 1920",
+  "title": "Eduardo Caba desarrolla sus Aires indios",
+  "description": "El compositor articula recursos pianísticos modernos con materiales melódicos vinculados al paisaje y a los imaginarios musicales del altiplano.",
+  "category": "obra"
+},
+{
+  "id": "velasco-maidana-amerindia",
+  "year": 1940,
+  "dateLabel": "1940",
+  "title": "Estreno del ballet Amerindia",
+  "description": "José Velasco Maidana presenta una obra escénica que vincula lenguaje sinfónico, danza e imaginarios indígenas dentro de un proyecto artístico nacional.",
+  "category": "obra"
+},
+{
+  "id": "gladys-moreno-radio",
+  "year": 1948,
+  "dateLabel": "Finales de la década de 1940",
+  "title": "Gladys Moreno inicia su proyección nacional",
+  "description": "Su presencia en la radio y en los escenarios convierte su voz en una referencia central para la difusión de canciones y ritmos bolivianos.",
+  "category": "persona"
+},
+{
+  "id": "matilde-casazola-primeras-canciones",
+  "year": 1956,
+  "dateLabel": "Década de 1950",
+  "title": "Matilde Casazola comienza a presentar sus canciones",
+  "description": "La compositora y poeta desarrolla un repertorio íntimo que renueva la relación entre poesía, canción popular y formas tradicionales bolivianas.",
+  "category": "persona"
+},
+{
+  "id": "edgar-jofre-charango",
+  "year": 1960,
+  "dateLabel": "Década de 1960",
+  "title": "El charango amplía su presencia en los conjuntos urbanos",
+  "description": "Una nueva generación de intérpretes incorpora el instrumento a escenarios, grabaciones y agrupaciones estables fuera de sus contextos regionales.",
+  "category": "movimiento"
+},
+{
+  "id": "pena-naira",
+  "year": 1965,
+  "dateLabel": "1965",
+  "title": "La Peña Naira se convierte en un espacio de renovación musical",
+  "description": "El espacio paceño reúne a intérpretes, artistas e intelectuales y favorece nuevas formas de presentar la música andina en un contexto urbano.",
+  "category": "institucion"
+},
+{
+  "id": "los-kjarkas",
+  "year": 1965,
+  "dateLabel": "Década de 1960",
+  "title": "Formación de Los Kjarkas",
+  "description": "Desde Cochabamba, la agrupación desarrolla un repertorio propio que posteriormente alcanza una amplia circulación nacional e internacional.",
+  "category": "agrupacion"
+},
+{
+  "id": "discolandia",
+  "year": 1967,
+  "dateLabel": "Década de 1960",
+  "title": "La industria discográfica boliviana amplía su catálogo",
+  "description": "Sellos y estudios nacionales permiten registrar y distribuir con mayor continuidad folklore, canción popular, música tropical y rock boliviano.",
+  "category": "tecnologia"
+},
+{
+  "id": "los-masis",
+  "year": 1969,
+  "dateLabel": "Finales de la década de 1960",
+  "title": "Nace el proyecto cultural Los Masis",
+  "description": "En Sucre se construye una experiencia que combina interpretación musical, formación de jóvenes e investigación de repertorios tradicionales.",
+  "category": "institucion"
+},
+{
+  "id": "proyeccion",
+  "year": 1979,
+  "dateLabel": "1979",
+  "title": "Formación del grupo Proyección",
+  "description": "La agrupación cochabambina surge en el entorno formativo vinculado a Los Kjarkas y desarrolla posteriormente una identidad musical propia.",
+  "category": "agrupacion"
+},
+{
+  "id": "oein",
+  "year": 1980,
+  "dateLabel": "1980",
+  "title": "Fundación de la Orquesta Experimental de Instrumentos Nativos",
+  "description": "Cergio Prudencio impulsa una agrupación que crea música contemporánea desde las posibilidades sonoras, colectivas y espaciales de los instrumentos andinos.",
+  "category": "institucion"
+},
+{
+  "id": "triptrica-oein",
+  "year": 1985,
+  "dateLabel": "1985–1986",
+  "title": "La OEIN desarrolla la obra Tríptica",
+  "description": "La composición de Cergio Prudencio consolida una escritura contemporánea concebida específicamente para una orquesta de instrumentos nativos.",
+  "category": "obra"
+},
+{
+  "id": "kala-marka",
+  "year": 1984,
+  "dateLabel": "1984",
+  "title": "Formación de Kala Marka",
+  "description": "El grupo paceño combina instrumentos andinos, composición propia y recursos contemporáneos para proyectar repertorios bolivianos a públicos internacionales.",
+  "category": "agrupacion"
+},
+{
+  "id": "musica-de-maestros",
+  "year": 1986,
+  "dateLabel": "1986",
+  "title": "Fundación de Música de Maestros",
+  "description": "Rolando Encinas crea una orquesta criolla dedicada a investigar, arreglar e interpretar repertorios fundamentales de la música popular boliviana.",
+  "category": "institucion"
+},
+{
+  "id": "coda-3",
+  "year": 1988,
+  "dateLabel": "1988",
+  "title": "Formación de Coda 3",
+  "description": "La banda paceña inicia una trayectoria que posteriormente, bajo el nombre de Octavia, se convertiría en una de las referencias del rock boliviano.",
+  "category": "agrupacion"
+},
+{
+  "id": "korys",
+  "year": 1990,
+  "dateLabel": "1990",
+  "title": "Formación de Los Korys",
+  "description": "La agrupación paceña participa en el crecimiento de la cumbia romántica boliviana y alcanza una amplia circulación popular durante los años noventa.",
+  "category": "agrupacion"
+},
+{
+  "id": "azul-azul",
+  "year": 1990,
+  "dateLabel": "Comienzos de la década de 1990",
+  "title": "Formación de Azul Azul",
+  "description": "Desde Santa Cruz, el grupo desarrolla una propuesta de pop, rock y música bailable que posteriormente consigue una circulación internacional excepcional.",
+  "category": "agrupacion"
+},
+{
+  "id": "llorando-se-fue-circulacion",
+  "year": 1990,
+  "dateLabel": "Comienzos de la década de 1990",
+  "title": "Llorando se fue alcanza circulación mundial",
+  "description": "Una composición boliviana interpretada originalmente por Los Kjarkas se transforma, mediante nuevas versiones, en una de las melodías bolivianas más difundidas internacionalmente.",
+  "category": "circulacion"
+},
+{
+  "id": "octavia-aura",
+  "year": 1996,
+  "dateLabel": "1996",
+  "title": "Coda 3 adopta el nombre Octavia y publica Aura",
+  "description": "El cambio de nombre y el lanzamiento del álbum consolidan una propuesta que mezcla rock, pop y sonoridades vinculadas con instrumentos andinos.",
+  "category": "obra"
+},
+{
+  "id": "atajo",
+  "year": 1996,
+  "dateLabel": "1996",
+  "title": "Formación de Atajo",
+  "description": "La banda paceña construye un rock urbano que incorpora cumbia, reggae, ritmos bolivianos y relatos sobre la vida cotidiana y los conflictos sociales.",
+  "category": "agrupacion"
+},
+{
+  "id": "la-bomba-azul-azul",
+  "year": 1998,
+  "dateLabel": "Finales de la década de 1990",
+  "title": "La Bomba lleva a Azul Azul a públicos internacionales",
+  "description": "La canción se difunde ampliamente fuera de Bolivia y se convierte en uno de los mayores éxitos internacionales de una agrupación popular boliviana.",
+  "category": "circulacion"
+},
+{
+  "id": "festival-guitarras-la-paz",
+  "year": 1999,
+  "dateLabel": "Finales de la década de 1990",
+  "title": "La guitarra clásica boliviana amplía su presencia internacional",
+  "description": "Una generación de intérpretes fortalece los recitales, festivales y circuitos de formación vinculados con la guitarra académica en Bolivia.",
+  "category": "movimiento"
+},
+{
+  "id": "ensamble-moxos",
+  "year": 2004,
+  "dateLabel": "2004",
+  "title": "La Escuela de Música de San Ignacio de Moxos inicia una nueva etapa",
+  "description": "Bajo la dirección de Raquel Maldonado, la formación musical se vincula con la investigación y recuperación de partituras conservadas por comunidades mojeñas.",
+  "category": "institucion"
+},
+{
+  "id": "archivo-musical-moxos",
+  "year": 2005,
+  "dateLabel": "Década de 2000",
+  "title": "Se amplía el archivo musical de San Ignacio de Moxos",
+  "description": "El trabajo de recopilación y organización revela miles de partituras vinculadas con tradiciones misionales, republicanas y comunitarias de la región.",
+  "category": "archivo"
+},
+{
+  "id": "ensamble-moxos-giras",
+  "year": 2007,
+  "dateLabel": "Década de 2000",
+  "title": "El Ensamble de Moxos lleva su repertorio fuera de Bolivia",
+  "description": "La agrupación presenta en escenarios internacionales obras recuperadas del archivo local y repertorios vinculados con la memoria musical mojeña.",
+  "category": "circulacion"
+},
+{
+  "id": "ebim-oruro",
+  "year": 2010,
+  "dateLabel": "2010",
+  "title": "Inicia actividades la Escuela Boliviana Intercultural de Música",
+  "description": "La institución comienza en Oruro con el objetivo de profesionalizar músicos y articular la formación académica con saberes musicales bolivianos.",
+  "category": "institucion"
+},
+{
+  "id": "luzmila-carpio-electronica",
+  "year": 2014,
+  "dateLabel": "2014",
+  "title": "Luzmila Carpio dialoga con la producción electrónica",
+  "description": "Nuevas remezclas y colaboraciones acercan su canto en quechua a circuitos globales de música electrónica y experimental.",
+  "category": "obra"
+},
+{
+  "id": "cantos-insurgentes",
+  "year": 2012,
+  "dateLabel": "2012",
+  "title": "La OEIN estrena Cantos insurgentes",
+  "description": "La obra de Cergio Prudencio profundiza la relación entre composición contemporánea, memoria política y la sonoridad colectiva de los instrumentos nativos.",
+  "category": "obra"
+},
+{
+  "id": "nuevas-escenas-digitales",
+  "year": 2020,
+  "dateLabel": "Década de 2020",
+  "title": "Las escenas musicales bolivianas se expanden en plataformas digitales",
+  "description": "Artistas de folklore, rock, rap, electrónica, música académica y músicas regionales encuentran nuevas formas de producción, archivo y circulación independiente.",
+  "category": "tecnologia"
+}
+]
